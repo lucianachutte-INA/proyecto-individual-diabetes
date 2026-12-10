@@ -1,0 +1,264 @@
+{
+  "n": 69987,
+  "rate": 0.08980239187277637,
+  "roc_auc": 0.6483759667264407,
+  "pr_auc": 0.16136950419205204,
+  "recall": 0.48504137492043287,
+  "precision": 0.14787502425771396,
+  "confusion": [
+    [
+      11535,
+      4391
+    ],
+    [
+      809,
+      762
+    ]
+  ],
+  "features": [
+    "edad_num",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "visitas_previas_totales",
+    "ratio_severidad_previa",
+    "intensidad_tratamiento_diaria",
+    "cant_farmacos_diabetes",
+    "flag_a1c_medido",
+    "flag_peso_registrado",
+    "race_clean",
+    "gender",
+    "tipo_admision",
+    "destino_alta",
+    "origen_admision",
+    "especialidad_agrupada",
+    "grupo_diag_1",
+    "A1Cresult_clean",
+    "max_glu_serum_clean",
+    "insulin",
+    "change",
+    "diabetesMed"
+  ],
+  "categories": {
+    "race_clean": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Other",
+      "Sin_Dato"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "tipo_admision": [
+      "Elective",
+      "Emergency",
+      "Newborn",
+      "No_Mapeado_Null",
+      "Trauma Center",
+      "Urgent"
+    ],
+    "destino_alta": [
+      "Alta_Voluntaria_AMA",
+      "Derivacion_Cuidado_Subagudo_Rehab",
+      "Domicilio",
+      "Domicilio_con_Asistencia",
+      "No_Mapeado_Null",
+      "Otro_Hospital_Institucion"
+    ],
+    "origen_admision": [
+      "Derivacion_Medica",
+      "Guardia_Emergencia",
+      "No_Mapeado_Null",
+      "Transferencia_Otro_Centro"
+    ],
+    "especialidad_agrupada": [
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "InternalMedicine",
+      "Orthopedics",
+      "Otras_Especialidades",
+      "Sin_Dato",
+      "Surgery-General"
+    ],
+    "grupo_diag_1": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "A1Cresult_clean": [
+      ">7",
+      ">8",
+      "No_Medido",
+      "Norm"
+    ],
+    "max_glu_serum_clean": [
+      ">200",
+      ">300",
+      "No_Medido",
+      "Norm"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "change": [
+      "Ch",
+      "No"
+    ],
+    "diabetesMed": [
+      "No",
+      "Yes"
+    ]
+  },
+  "ranges": {
+    "edad_num": [
+      5,
+      95
+    ],
+    "time_in_hospital": [
+      1,
+      14
+    ],
+    "num_lab_procedures": [
+      1,
+      132
+    ],
+    "num_procedures": [
+      0,
+      6
+    ],
+    "num_medications": [
+      1,
+      81
+    ],
+    "number_outpatient": [
+      0,
+      42
+    ],
+    "number_emergency": [
+      0,
+      42
+    ],
+    "number_inpatient": [
+      0,
+      12
+    ],
+    "number_diagnoses": [
+      1,
+      16
+    ],
+    "visitas_previas_totales": [
+      0,
+      49
+    ],
+    "cant_farmacos_diabetes": [
+      0,
+      6
+    ],
+    "flag_a1c_medido": [
+      0,
+      1
+    ],
+    "flag_peso_registrado": [
+      0,
+      1
+    ]
+  },
+  "age_stats": [
+    {
+      "edad_num": 5,
+      "size": 153,
+      "mean": 0.0196078431372549
+    },
+    {
+      "edad_num": 15,
+      "size": 534,
+      "mean": 0.04868913857677903
+    },
+    {
+      "edad_num": 25,
+      "size": 1121,
+      "mean": 0.07404103479036575
+    },
+    {
+      "edad_num": 35,
+      "size": 2692,
+      "mean": 0.06983655274888559
+    },
+    {
+      "edad_num": 45,
+      "size": 6828,
+      "mean": 0.07410661980082016
+    },
+    {
+      "edad_num": 55,
+      "size": 12351,
+      "mean": 0.07124929155533966
+    },
+    {
+      "edad_num": 65,
+      "size": 15688,
+      "mean": 0.09019632840387558
+    },
+    {
+      "edad_num": 75,
+      "size": 17749,
+      "mean": 0.10237196461772494
+    },
+    {
+      "edad_num": 85,
+      "size": 11110,
+      "mean": 0.10792079207920792
+    },
+    {
+      "edad_num": 95,
+      "size": 1761,
+      "mean": 0.09540034071550256
+    }
+  ],
+  "prior_stats": [
+    {
+      "grupo": 0,
+      "size": 61792,
+      "mean": 0.08128883997928535
+    },
+    {
+      "grupo": 1,
+      "size": 5798,
+      "mean": 0.12883753018282165
+    },
+    {
+      "grupo": 2,
+      "size": 1501,
+      "mean": 0.18520986009327114
+    },
+    {
+      "grupo": 3,
+      "size": 463,
+      "mean": 0.23758099352051837
+    },
+    {
+      "grupo": 4,
+      "size": 433,
+      "mean": 0.29330254041570436
+    }
+  ]
+}
